@@ -24,7 +24,6 @@
 
 ![image](https://github.com/user-attachments/assets/743a2603-37d5-432d-9e76-f0d8d52259dd)
 
-### 5. Once the button is pressed, all the values for the subsystem can be tuned under some path that is to be found but it will have under something like 
-`NT:/Tuning`
+### 5. Once the button is pressed, all the values for the subsystem can be tuned under something like `NT:/Tuning` at the very bottom of the menu
 
 ### 6. With advantage scope open, find the mechanism and watch it in a new mechanism tab while you fine tune the values such as hard limits and pids
