@@ -18,5 +18,13 @@
 
 ### 3. Open Elastic and create a new tab named 'MechanismNameHere'_Tuning
 
-### 4. 
-<img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/882bc6a8-8bc2-41e7-9c69-5bd93095ba9f" />
+### 4. Under your new tab, click add widget and navigate to 
+`NT:/SmartDashboard/MECHANISM_NAME/Commands/SUBSYSTEM_NAME/Live Tuning`
+> drag button to window
+
+![image](https://github.com/user-attachments/assets/743a2603-37d5-432d-9e76-f0d8d52259dd)
+
+### 5. Once the button is pressed, all the values for the subsystem can be tuned under some path that is to be found but it will have under something like 
+`NT:/Tuning`
+
+### 6. With advantage scope open, find the mechanism and watch it in a new mechanism tab while you fine tune the values such as hard limits and pids
