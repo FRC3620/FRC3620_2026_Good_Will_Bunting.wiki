@@ -26,4 +26,7 @@
 
 ### 5. Once the button is pressed, all the values for the subsystem can be tuned under something like `NT:/Tuning` at the very bottom of the menu
 
+### 6. Drag all necessary widgets from the Tuning dropdown for your mechanism
+ > Consider items like PIDs, feedforwards, limits, and setpoints or velocities depending on mechanism type
+
 ### 6. With advantage scope open, find the mechanism and watch it in a new mechanism tab while you fine tune the values such as hard limits and pids
