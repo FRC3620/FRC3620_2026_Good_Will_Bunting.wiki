@@ -18,16 +18,6 @@
 
 ### 3. Open Elastic and create a new tab named 'MechanismNameHere'_Tuning
 
-### 4. In a new branch on Good_Will_Bunting, create a way to better control your mechanism. A slider might be advisable and could be implemented with something like this:
-```Java
-Shuffleboard.getTab("Intake_Roller_Tuning")
-   .add("Roller Speed (rad/s)", 0)
-   .withWidget(BuiltInWidgets.kNumberSlider)
-   .withProperties(Map.of("min", -2, "max", 2)) // specify widget properties here
-   .getEntry();
-```
- > I would call this branch something like "intakeRollersDashboardSlider"
-
 ### 5. Under your new tab, click add widget and navigate to 
 `NT:/SmartDashboard/MECHANISM_NAME/Commands/SUBSYSTEM_NAME/Live Tuning`
 > drag button to window
