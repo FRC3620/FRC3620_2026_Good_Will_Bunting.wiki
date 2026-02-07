@@ -30,3 +30,4 @@
  > Consider items like PIDs, feedforwards, limits, and setpoints or velocities depending on mechanism type
 
 ### 7. With advantage scope open, find the mechanism and watch it in a new mechanism tab while you fine tune the values
+ > See [[Tuning PIDs]]
