@@ -29,4 +29,4 @@
 ### 6. Drag all necessary widgets from the Tuning dropdown for your mechanism
  > Consider items like PIDs, feedforwards, limits, and setpoints or velocities depending on mechanism type
 
-### 6. With advantage scope open, find the mechanism and watch it in a new mechanism tab while you fine tune the values such as hard limits and pids
+### 7. With advantage scope open, find the mechanism and watch it in a new mechanism tab while you fine tune the values
