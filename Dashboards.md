@@ -26,6 +26,7 @@ Shuffleboard.getTab("Intake_Roller_Tuning")
    .withProperties(Map.of("min", -2, "max", 2)) // specify widget properties here
    .getEntry();
 ```
+ > I would call this branch something like "intakeRollersDashboardSlider"
 
 ### 5. Under your new tab, click add widget and navigate to 
 `NT:/SmartDashboard/MECHANISM_NAME/Commands/SUBSYSTEM_NAME/Live Tuning`
